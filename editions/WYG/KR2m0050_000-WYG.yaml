@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0050/WYG/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書史部十三
+  hash: sha256:37715509aef7f3494164bc585a87d8624d4b4517ea757749fe3b4d88b8516ad7
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0050_WYG_000-1a, image: WYG0663/WYG0663-0437a.png}
+body:
+  text: 歴代兵制政書類四軍政之屬提要臣等謹案歴代兵制八卷宋陳傅良撰傅良字君舉瑞安人乾道中進士官至寶謨閣待制是書上溯成周鄉遂之法及春秋秦漢唐以來歴代兵制之得失于宋代言之尤詳如太祖躬定軍制親衛殿禁戍守更迭京師府畿内外相維發兵轉餉捕盗之制皆能撮舉其大㫖其總論之中謂祖宗時兵雖少而至精逮咸平後邊境之兵増至六十萬皇祐初兵已一百四十一萬謂之兵而不知戰給漕輓服工役繕河防供寢廟養國馬者皆兵也疲老而坐食前世之兵未有猥多如今日者總户口嵗入之數而以百萬之兵計之無慮十户而資一廂兵十萬而給一散卒其兵職衛士之給又浮費數倍何得而不大蹙云云其言至為深切葢傅良當南宋之時目睹主弱兵驕之害故著為是書追原致弊之本可謂切于時務者矣乾隆四十六年九月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:f1f927cdec80705276dc6be9118980442f7e8a58cbc251a9046a91a2d678f362
+metadata:
+  title: 歷代兵制
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:52:50.320183'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR2m0050/KR2m0050_000.txt
+hash: sha256:71d292776fd3093def7e0a1b517c327ebf0e7225d171dd8f624f1a343abf63a8
